@@ -46,5 +46,3 @@ Right after the 394 vote, those balances go back to their owners through their o
 ## Follow along
 
 We post a weekly update every Friday on X [@polkadex](https://x.com/polkadex), [Discord](https://discord.gg/cYzBHUF6U) and in [Telegram](http://t.me/Polkadex). Every vote lives at [explorer.polkadex.ee/democracy](https://explorer.polkadex.ee/democracy), the code at [github.com/Polkadex-Substrate](https://github.com/Polkadex-Substrate), and the roadmap at [polkadex.ee/roadmap](https://polkadex.ee/roadmap).
-
-**We ship. You vote.**
